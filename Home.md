@@ -3,7 +3,7 @@
 ## Erstellen Sie die Planung einer mobile App nach einer eigenen Idee, dazu erstellen sie geeignete Screen Skizzen ihrer Idee auf Papier in einer Art Storyboard in welchem Sie den Ablauf der Screen-Folgen darstellen. Sie listen alle Funktionalitäten auf!Erstellen Sie die Planung einer mobile App nach einer eigenen Idee, dazu erstellen sie geeignete Screen Skizzen ihrer Idee auf Papier in einer Art Storyboard in welchem Sie den Ablauf der Screen-Folgen darstellen. Sie listen alle Funktionalitäten auf!
 
 ## Projektplanung – Mobile App „Team Status“
-1. Idee & Ziel
+1. Idee 
 
 In einer Firma sollen Mitarbeitende ihren Verfügbarkeitsstatus für Meetings mit einem Tipp setzen: Verfügbar, Beschäftigt (z. B. in Sitzung) oder Abwesend. Kollegen oder Kolleginnen sehen den Status in Echtzeit.
 
