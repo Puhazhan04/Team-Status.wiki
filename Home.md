@@ -40,3 +40,22 @@ Kurzer Sound (Benachrichtigungston)
 Auth & Storage
 Firebase Auth (Email/Passwort)
 Cloud Firestore (Status in Subcollection; Realtime-Listener für Team-Übersicht)
+
+## b)
+## Beschreiben Sie genau welche Elemente und wie Sie die Aktoren/Sensoren, die persistente speicherung, die Authentifizierung oder das Lokal Storage benutzen werden!
+
+Vibration (Haptik)
+Wird ausgelöst, wenn ein Benutzer eine Status-Anfrage von einem Teammitglied erhält.
+→ Dadurch bekommt der Nutzer ein taktiles Feedback.
+
+Benachrichtigungston (Sound)
+Beim Empfangen einer Team-Benachrichtigung wird ein kurzer Ton abgespielt.
+→ Dadurch wird der Nutzer akustisch informiert.
+
+Persistente Speicherung: Firebase Firestore
+Der aktuelle Status jedes Benutzers (z. B. „Verfügbar“ oder „Beschäftigt“) sowie Kommentare und Teamdaten werden in Firestore gespeichert.
+→ So können alle Teammitglieder den Status in Echtzeit sehen.
+
+Authentifizierung: Firebase Authentication
+Die Anmeldung erfolgt über E-Mail und Passwort.
+Der Nutzer erhält nach der Anmeldung eine eindeutige UID, die zur Zuordnung seiner Daten in Firestore verwendet wird.
