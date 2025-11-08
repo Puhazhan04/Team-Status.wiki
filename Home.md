@@ -12,3 +12,30 @@ Lokale/Push-Benachrichtigungen (Ton/Banner)
 Haptisches Feedback/Vibration beim Statuswechsel
 
 ## Storyboard
+
+[0] Splash/Loading
+      |
+      v
+[1] Login/Registrierung  -->  [1a] Passwort zurücksetzen
+      |
+      v
+[2] Team-Auswahl/Beitritt (Team-Code eingeben oder Team erstellen)
+      |
+      v
+[3] Home/Status
+   ├─ Toggle: Verfügbar ↔ Beschäftigt
+   ├─ „Fokus bis…“ (optional Timer)
+   ├─ Kurzer Kommentar: „Im Daily“, „Telefonat“, …
+   └─ Navigation → [4] Team-Übersicht / [5] Benachrichtigungen / [6] Profil
+
+[4] Team-Übersicht (Liste aller Mitglieder + Status in Echtzeit)
+   ├─ Mitglied antippen → [4a] Detail (letzter Wechsel, Notizen)
+   └─ „Status anfragen“ (schickt Push, triggert Sound + Vibration beim Empfänger)
+
+[5] Benachrichtigungen (Eingehende/gesendete Anfragen & Antworten)
+
+[6] Profil/Einstellungen
+   ├─ Name, Avatar
+   ├─ Standard-Status beim Start
+   ├─ Push an/aus, Sound an/aus, Vibration an/aus
+   └─ Abmelden
