@@ -14,4 +14,29 @@ Haptisches Feedback/Vibration beim Statuswechsel
 ## Storyboard
 <img width="1600" height="2400" alt="team_status_storyboard_text" src="https://github.com/user-attachments/assets/5b61984e-c044-4bfa-8ba6-e623119a4f49" />
 
+# c)
+# Erstellen Sie hier einen Testplan (Anwendungsfälle als Testfälle) in dem ersichtlich ist wie Sie die App am Ende testen werden!
+<img width="1600" height="727" alt="testplan_kurz" src="https://github.com/user-attachments/assets/b37273e8-c9fa-4f4d-a867-6d4905c2d582" />
 
+# 2 Aufgabe 2: Mobile App – Lösungskonzept erarbeiten
+## a)
+## Beschreiben Sie kurz wie sie die Mobile App entwickeln werden, mit welchem Framework und was für ein Typ der Mobilen App es sein wird (native App, Hybrid, WebApp). Der aufbau und die wichtigsten Komponenten werden hier beschrieben.
+
+Framework: React Native (Expo)
+
+Wichtige Komponenten:
+
+Screens
+Splash (Session check)
+Login/Registrierung (Passwort zurücksetzen)
+Team wählen/beitreten (Team-Code, Team erstellen)
+Home/Status (Toggle Verfügbar/Beschäftigt/Meeting, Kommentar, „bis…“-Timer)
+Team-Übersicht (Echtzeitliste, Tippen → Detail)
+Benachrichtigungen (eingehend/gesendet)
+Profil/Einstellungen (Name/Avatar, Push an/aus, Sound an/aus, Vibration an/aus, Logout)
+Vibration/Haptics (bei eingehender Status-Anfrage)
+Kurzer Sound (Benachrichtigungston)
+
+Auth & Storage
+Firebase Auth (Email/Passwort)
+Cloud Firestore (Status in Subcollection; Realtime-Listener für Team-Übersicht)
