@@ -12,6 +12,6 @@ Lokale/Push-Benachrichtigungen (Ton/Banner)
 Haptisches Feedback/Vibration beim Statuswechsel
 
 ## Storyboard
-<img width="554" height="956" alt="image" src="https://github.com/user-attachments/assets/b21136f1-817e-4ed3-a84e-d12dfbbc6334" />
+<img width="1600" height="2400" alt="team_status_storyboard_text" src="https://github.com/user-attachments/assets/5b61984e-c044-4bfa-8ba6-e623119a4f49" />
 
 
