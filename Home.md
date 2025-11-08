@@ -5,7 +5,7 @@
 ## Projektplanung – Mobile App „Team Status“
 1. Idee & Ziel
 
-In einer Firma sollen Mitarbeitende ihren Verfügbarkeitsstatus für Meetings mit einem Tipp setzen: Verfügbar, Beschäftigt (z. B. in Sitzung) oder Abwesend. Kolleen oder Kolleginnen sehen den Status in Echtzeit.
+In einer Firma sollen Mitarbeitende ihren Verfügbarkeitsstatus für Meetings mit einem Tipp setzen: Verfügbar, Beschäftigt (z. B. in Sitzung) oder Abwesend. Kollegen oder Kolleginnen sehen den Status in Echtzeit.
 
 Lokale/Push-Benachrichtigungen (Ton/Banner)
 
