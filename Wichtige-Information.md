@@ -1,0 +1,26 @@
+# Wichtiger Hinweis zur Anmeldung
+
+Um die App nutzen zu können, muss sich die Benutzerin zuerst registrieren.
+Nach der erfolgreichen Registrierung kann sie sich jederzeit mit der registrierten E-Mail-Adresse und dem Passwort einloggen.
+
+**Ablauf:**
+
+Registrieren → E-Mail & Passwort eingeben
+
+Konto wird erstellt und in Firebase gespeichert
+
+Login → Mit derselben E-Mail & Passwort anmelden
+
+Danach wird automatisch das Dashboard geöffnet
+
+# Hinweis zur Team-Funktion
+
+Nachdem sich die Benutzerin registriert und eingeloggt hat, kann sie ein neues Team erstellen.
+Sobald ein Team erfolgreich erstellt wurde, erscheint unter dem Menüpunkt:
+
+## 👥 Team-Übersicht
+
+der neu generierte Team-Code, den sie an andere Mitglieder weitergeben kann.
+
+Dieser Code ermöglicht es anderen Benutzern, dem Team beizutreten.
+<img width="314" height="152" alt="image" src="https://github.com/user-attachments/assets/6b67c76d-dd3d-4fa7-aa4a-3ebbd9b7bc0f" />
