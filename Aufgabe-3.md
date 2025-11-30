@@ -1,6 +1,6 @@
 # ** Aufgabe 3: Mobile App – programmieren**
 
-3a) Mobile App – Funktionalität und Mockups
+## 3a) Mobile App – Funktionalität und Mockups
 
 Die geplante App ist eine Team-Status-App, mit der Mitarbeiter*innen ihren aktuellen Arbeitsstatus („verfügbar“, „beschäftigt“, „im Meeting“ usw.) für das Team sichtbar machen können.
 Die Umsetzung erfolgte mit React Native im Expo.
