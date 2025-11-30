@@ -28,9 +28,9 @@ Plattformen: Android (APK),IOS, zusätzlich Web-Preview über Expo
 # Umgesetzter Screen-Flow (Mockups → Umsetzung)
 ## [0] Splash / Loading
 
-## Datei: app/index.tsx
+**Datei: app/index.tsx**
 
-Funktionen:
+**Funktionen:**
 
 App-Logo („TS“ Kreislogo) und App-Name „TEAM STATUS“ werden angezeigt.
 
@@ -42,9 +42,9 @@ Wenn nein → Weiterleitung auf /login
 
 Entspricht dem geplanten Splash-Screen im Mockup.
 
-[1] Login / Registrierung
+## [1] Login / Registrierung
 
-Login-Screen
+## Login-Screen
 
 Datei: app/login.tsx + components/LoginBildschirm.tsx
 
@@ -68,7 +68,7 @@ Leere Felder werden abgefangen und mit einer Fehlermeldung angezeigt.
 
 Firebase-Fehler (z. B. auth/invalid-credential) werden im UI angezeigt.
 
-Registrierung
+## Registrierung
 
 Datei: app/register.tsx + components/RegisterBildschirm.tsx
 
@@ -98,7 +98,7 @@ createdAt (Timestamp)
 
 Bei bereits registrierter E-Mail erscheint eine passende Fehlermeldung.
 
-[1a] Passwort zurücksetzen
+## [1a] Passwort zurücksetzen
 
 Datei: app/reset.tsx + components/ResetPasswortBildschirm.tsx
 
@@ -114,11 +114,11 @@ Link „Zurück zum Login“ → Navigation zurück zu /login
 
 Entspricht dem Mockup „Passwort zurücksetzen“.
 
-[2] Team-Auswahl / Beitritt
+## [2] Team-Auswahl / Beitritt
 
 Datei: app/join.tsx + components/TeamSetupBildschirm.tsx
 
-Modus „select“:
+## Modus „select“:
 
 Auswahl zwischen:
 
@@ -126,7 +126,7 @@ Auswahl zwischen:
 
 „Neues Team erstellen“
 
-Team beitreten:
+## Team beitreten:
 
 Eingabe eines bestehenden Team-Codes
 
@@ -134,7 +134,7 @@ Eingabe eines bestehenden Team-Codes
 
 User-Eintrag wird mit teamCode aktualisiert
 
-Neues Team erstellen:
+## Neues Team erstellen:
 
 Eingabe des Teamnamens
 
@@ -146,7 +146,7 @@ User erhält teamCode: code
 
 Nach erfolgreicher Aktion → Navigation zurück auf /dashboard.
 
-[3] Home / Status (Dashboard)
+## [3] Home / Status (Dashboard)
 
 Datei: app/dashboard.tsx + components/DashboardBildschirm.tsx
 
@@ -202,7 +202,7 @@ Navigation rechts oben:
 
 Beide Icons entsprechen der Planung „Navigation unten/oben“.
 
-[4] Team-Übersicht
+## [4] Team-Übersicht
 
 Datei: app/team.tsx + components/TeamListeBildschirm.tsx
 
@@ -238,7 +238,7 @@ Erzeugt in notifications/{memberId} eine neue Notification vom Typ status_reques
 
 Vibration + Meldung „Anfrage an X wurde gesendet“
 
-[4a] Detailansicht Mitglied
+## [4a] Detailansicht Mitglied
 
 Datei: app/mitarbeiter/[id].tsx + components/MitarbeiterBildschirm.tsx
 
@@ -250,7 +250,7 @@ Zeigt Avatar, Name, E-Mail und Status inkl. Nachricht an
 
 Button „← Zurück“ zur Teamliste
 
-[x] Benachrichtigungen
+## [x] Benachrichtigungen
 
 Datei: app/notifications.tsx
 
@@ -278,7 +278,7 @@ Badge:
 
 Auf dem 🔔-Icon im Dashboard wird die Anzahl ungelesener Benachrichtigungen angezeigt (1, 2, …, „9+“).
 
-Profil
+## Profil
 
 Datei: app/profile.tsx
 
