@@ -98,3 +98,29 @@ Zusätzlich kann eingetragen werden:
 * Sobald die Nachricht geöffnet wird, wird sie als „gelesen“ markiert.
 
 * Die Badge-Zahl wird reduziert.
+
+# Mitarbeiter-Detailansicht
+
+* Zeigt alle Informationen des Mitarbeiters:
+
+* Name
+
+* E-Mail
+
+* Status
+
+* Statusnachricht
+
+* Timer („bis …“)
+
+* Die Daten aktualisieren sich in Echtzeit über Firebase.
+
+# Profil
+
+* Benutzer kann im Profil seine E-Mail einsehen.
+
+* Logout-Button führt zurück zum Login.
+
+# Logout
+
+* Benutzer wird abgemeldet und zur Login-Seite zurückgeführt.
