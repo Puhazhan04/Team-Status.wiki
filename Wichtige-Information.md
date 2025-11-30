@@ -23,8 +23,18 @@ Sobald ein Team erfolgreich erstellt wurde, erscheint unter dem Menüpunkt:
 
 ## 👥 Team-Übersicht
 
-der neu generierte Team-Code, den sie an andere Mitglieder weitergeben kann.
+## Team erstellen
 
-Dieser Code ermöglicht es anderen Benutzern, dem Team beizutreten.
+* Benutzer kann ein neues Team erstellen.
+
+* Es wird automatisch ein Team-Code generiert.
+
+* Das erstellte Team erscheint direkt unter 👥 Team-Übersicht.
+
+## Team beitreten
+
+* Benutzer kann mit einem vorhandenen Team-Code einem Team beitreten.
+
+* Nach dem Beitritt erscheint das Team ebenfalls unter Team-Übersicht.
 
 <img width="314" height="152" alt="image" src="https://github.com/user-attachments/assets/6b67c76d-dd3d-4fa7-aa4a-3ebbd9b7bc0f" />
