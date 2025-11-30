@@ -78,3 +78,93 @@ Dies lädt die App automatisch nach:
 
 * App Store Connect → TestFlight / App Store
 
+## Schritt 4 – App in App Store Connect vorbereiten
+
+  Auf https://appstoreconnect.apple.com/
+  einloggen
+
+ „Meine Apps“ → „Neue App“
+
+ folgende Punkte ausfüllen:
+
+ * App-Name
+
+*  Sprache (z. B. Deutsch)
+
+*  Bundle-ID (muss identisch zur App sein)
+
+*  Kategorien
+
+*  Altersfreigabe
+
+ Screenshots hinzufügen (iPhone 6.5" & 5.5")
+
+ App-Beschreibung und Icon hochladen
+
+ Datenschutzrichtlinie angeben
+
+## Schritt 5 – App testen (TestFlight)
+
+Unter „TestFlight“ ist der EAS-Build bereits sichtbar
+
+Tester hinzufügen:
+
+* interne Tester (Team)
+
+* externe Tester (mit Apple Prüfung)
+
+Testversion veröffentlichen
+
+## Schritt 6 – App zur Überprüfung einreichen
+
+Unter App Store → „Version hinzufügen“
+
+Metadaten eintragen
+
+EAS-Build auswählen
+
+„App zur Überprüfung senden“
+
+Apple überprüft die App
+
+Nach Freigabe → Veröffentlichung im App Store
+
+## 4b) Paketierte Datei (.ipa) – Beschreibung
+
+Die fertige App für iOS liegt als .ipa Datei vor.
+
+## Wie die .ipa erzeugt wurde
+
+EAS Build ausgeführt:
+
+eas build -p ios --profile preview
+
+
+EAS generiert automatisch:
+
+* Zertifikate
+
+* Provisioning Profile
+
+Die .ipa wurde über Expo heruntergeladen.
+
+Dateiinhalt
+
+Die .ipa enthält:
+
+* React Native App Bundle
+
+* JavaScript-Bundle
+
+* Assets (Icons, Bilder, notification.mp3)
+
+* iOS-Plist-Konfiguration
+
+* Apple-Signaturen
+
+Die Datei kann:
+
+* direkt über TestFlight verteilt werden
+
+* für die App Store Veröffentlichung genutzt werden
+
