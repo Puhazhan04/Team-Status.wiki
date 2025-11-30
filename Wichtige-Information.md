@@ -38,3 +38,60 @@ Sobald ein Team erfolgreich erstellt wurde, erscheint unter dem Menüpunkt:
 * Nach dem Beitritt erscheint das Team ebenfalls unter Team-Übersicht.
 
 <img width="314" height="152" alt="image" src="https://github.com/user-attachments/assets/6b67c76d-dd3d-4fa7-aa4a-3ebbd9b7bc0f" />
+
+## Team-Übersicht & Mitgliederliste
+
+* Alle Teammitglieder werden in Echtzeit angezeigt.
+
+* Zu jedem Mitglied sieht man:
+
+* Name
+
+* E-Mail
+
+* Aktueller Status
+
+* Statusnachricht
+
+* Tippt man auf ein Mitglied, öffnet sich die Detailansicht.
+
+## Status setzen
+
+Benutzer können ihren Status ändern:
+
+* 🟢 Verfügbar
+
+* 🔴 Beschäftigt
+
+* 🟡 Abwesend
+
+* 🔵 Im Meeting
+
+Zusätzlich kann eingetragen werden:
+
+* eine Statusnachricht
+
+* ein Timer (z. B. „bis 14:30“)
+
+## ⏱ Timer-Funktion
+
+* Stellt der Benutzer z. B. „bis 14:30“, wird der Status automatisch zurück auf verfügbar gesetzt aber der Timer kann ma nur mit dem Handy einstellen mit dem Web geht nicht.
+
+
+## Benachrichtigungen
+
+## Status anfragen
+
+* Ein Benutzer kann bei einem anderen eine Status-Anfrage schicken.
+
+* Der Empfänger bekommt:
+
+* 🔔 Push-Benachrichtigung
+
+* 🔴 Badge-Icon mit Anzahl ungelesener Nachrichten
+
+## Notification lesen
+
+* Sobald die Nachricht geöffnet wird, wird sie als „gelesen“ markiert.
+
+* Die Badge-Zahl wird reduziert.
