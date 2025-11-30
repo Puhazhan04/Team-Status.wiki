@@ -1,4 +1,4 @@
-Aufgabe 3: Mobile App – programmieren# 
+**### Aufgabe 3: Mobile App – programmieren**
 
 3a) Mobile App – Funktionalität und Mockups
 
