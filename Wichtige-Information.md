@@ -55,7 +55,7 @@ Sobald ein Team erfolgreich erstellt wurde, erscheint unter dem Menüpunkt:
 
 * Tippt man auf ein Mitglied, öffnet sich die Detailansicht.
 
-## Status setzen
+#  Status setzen
 
 Benutzer können ihren Status ändern:
 
@@ -76,6 +76,9 @@ Zusätzlich kann eingetragen werden:
 ## ⏱ Timer-Funktion
 
 * Stellt der Benutzer z. B. „bis 14:30“, wird der Status automatisch zurück auf verfügbar gesetzt aber der Timer kann ma nur mit dem Handy einstellen mit dem Web geht nicht.
+
+![WhatsApp Bild 2025-11-30 um 23 51 46_90904814](https://github.com/user-attachments/assets/f8560896-85ca-4f58-a52e-bb61d8499b5f)
+
 
 
 ## Benachrichtigungen
