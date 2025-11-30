@@ -1,6 +1,9 @@
 # Wichtiger Hinweis zur Anmeldung
 
 Um die App nutzen zu können, muss sich die Benutzerin zuerst registrieren.
+Klicken Sie dazu bitte auf „Hier registrieren“.
+<img width="607" height="610" alt="image" src="https://github.com/user-attachments/assets/fa66e478-bfdc-4c2a-83f8-9fa3dfacd3ed" />
+
 Nach der erfolgreichen Registrierung kann sie sich jederzeit mit der registrierten E-Mail-Adresse und dem Passwort einloggen.
 
 **Ablauf:**
