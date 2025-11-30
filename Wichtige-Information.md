@@ -1,3 +1,8 @@
+# Als Erstes müssen im Projektverzeichnis alle benötigten Pakete installiert werden.
+# Dazu im Terminal folgenden Befehl ausführen:
+# npm install
+
+
 # Wichtiger Hinweis zur Anmeldung
 
 Um die App nutzen zu können, müssen sich die Benutzern zuerst registrieren.
