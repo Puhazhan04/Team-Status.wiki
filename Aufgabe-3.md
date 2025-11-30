@@ -19,4 +19,8 @@ Firebase Realtime Database
 
 Benachrichtigung/Sensorik: Vibration + Sound via expo-av
 
+## Codeverwaltung
+
+Projekt lokal in IntelliJ IDEA entwickelt
+
 Plattformen: Android (APK),IOS, zusätzlich Web-Preview über Expo
