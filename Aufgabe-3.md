@@ -25,10 +25,10 @@ Projekt lokal in IntelliJ IDEA entwickelt
 
 Plattformen: Android (APK),IOS, zusätzlich Web-Preview über Expo
 
-Umgesetzter Screen-Flow (Mockups → Umsetzung)
-[0] Splash / Loading
+# Umgesetzter Screen-Flow (Mockups → Umsetzung)
+## [0] Splash / Loading
 
-Datei: app/index.tsx
+## Datei: app/index.tsx
 
 Funktionen:
 
