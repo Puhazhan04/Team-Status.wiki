@@ -20,6 +20,18 @@ Die App wird mit React Native + Expo entwickelt und ist somit eine Hybrid-App, d
 
 * State Management ------>           React Hooks
 
+# App-Aufbau
+
+1. Screens / Komponenten
+1. Splash – prüft Login-Status via Firebase
+1. Login / Registrierung / Passwort zurücksetzen
+1. Team erstellen oder Team beitreten
+1. Dashboard (Status setzen)
+1. Teamübersicht
+1. Mitarbeiter-Detailansicht
+1. Benachrichtigungen
+1. Profil & Logout
+
 
 
 
