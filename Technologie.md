@@ -32,6 +32,48 @@ Die App wird mit React Native + Expo entwickelt und ist somit eine Hybrid-App, d
 1. Benachrichtigungen
 1. Profil & Logout
 
+# Mobile App programmieren
 
+Umsetzung der geplanten Funktionen
+
+Splash Screen
+* Prüft via onAuthStateChanged, ob ein Benutzer angemeldet ist
+* Leitet zu Dashboard oder Login weiter
+
+Login & Registrierung
+
+Login
+* Eingabe E-Mail & Passwort
+* Fehler werden angezeigt (z. B. falsches Passwort)
+* Weiterleitung → /dashboard
+* Registrierung:
+* Firebase erstellt neuen Benutzer
+* Eintrag in /users/{uid}
+* Startstatus wird gesetzt
+
+Passwort zurücksetzen
+
+* Eingabe der E-Mail-Adresse
+* sendPasswordResetEmail()
+* Rückmeldung per Alert
+
+Team-Funktionen
+
+Team beitreten
+
+* Eingabe eines Teamcodes
+* Überprüfung ob teams/{code} existiert
+* user.teamCode wird gesetzt
+
+Neues Team erstellen
+
+* Eingabe Teamname
+* Automatische Codegenerierung: TEAM-ABC123
+* Eintrag in Firebase
+* User wird automatisch Team zugeordnet
+
+Team erscheint danach im Menüpunkt:
+
+➡️ 👥 Team-Übersicht
 
 
