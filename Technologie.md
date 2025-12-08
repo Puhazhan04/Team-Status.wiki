@@ -73,7 +73,54 @@ Neues Team erstellen
 * User wird automatisch Team zugeordnet
 
 Team erscheint danach im Menüpunkt:
-
 ➡️ 👥 Team-Übersicht
+
+# Dashboard – Status setzen
+
+Status wählen:
+* 🟢 verfügbar
+* 🔴 beschäftigt
+* 🔵 meeting
+* 🟡 abwesend
+
+Statusnachricht eingeben
+
+Timer setzen („bis 14:30“)
+Timer-Auswahl funktioniert nur auf dem Handy, nicht im Web
+
+# Auto-Reset Funktion
+
+Wenn statusUntil < Jetzt, ändert die App den Status automatisch auf Verfügbar.
+
+# Team-Übersicht
+
+Echtzeitliste aller Team-Mitglieder:
+
+* Name
+* E-Mail
+* Status
+* Nachricht
+* Endzeit
+
+Tap → zeigt Detailansicht
+
+# Status anfragen (Benachrichtigungen)
+
+Beim Tippen auf „Status anfragen“:
+
+* Neuer Eintrag in /notifications/{userId}
+* Badge-Zähler aktualisiert
+
+# Benachrichtigungen
+
+* Liste aller ungelesenen Meldungen
+* Beim Öffnen → read = true
+* Badge aktualisiert
+* Einzeln löschen oder „Alle löschen“
+
+# Profil & Logout
+
+* Zeigt E-Mail
+* Button: Logout → zurück zu Login
 
 
